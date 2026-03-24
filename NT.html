@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nexus | New Tab</title>
+  <title>PandaProxy | New Tab</title>
   <link rel="preconnect" href="https://fonts.gstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -13,7 +13,7 @@
         padding: 0;
         min-height: 100vh;
         width: 100%;
-        font-family: 'Nunito', sans-serif;
+        font-family: "Comic Sans MS", "Comic Sans", cursive;
         background-color: #1a1a1a;
         background-position: center;
         background-repeat: no-repeat;
@@ -146,7 +146,7 @@
   <div class="loader" id="loader"><div class="spinner"></div></div>
 
   <div class="glass-panel">
-    <h1>Nexus</h1>
+    <h1>PandaProxy</h1>
     
     <div class="time-container">
       <div class="clock" id="clock">00:00</div>
@@ -216,7 +216,7 @@
 
     function loadBackground() {
       const savedBg = localStorage.getItem('customBg');
-      document.body.style.backgroundImage = savedBg ? `url(${savedBg})` : "url('nexus.jpg')";
+      document.body.style.backgroundImage = savedBg ? `url(${savedBg})` : "url('panda.jpg')";
     }
     loadBackground();
 
